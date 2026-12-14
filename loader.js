@@ -52,6 +52,7 @@
     "nbeauty1.youcan.store": "hocine4", 
     "riadboutique.store": "hocine4",
     "sanae-shoop.youcan.store": "hocine4",
+    "nutriroudana.youcan.store": "hocine4",
     "zerodix1.youcan.store": "hocine3",
     
 
