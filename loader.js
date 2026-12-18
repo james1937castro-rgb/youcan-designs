@@ -56,6 +56,7 @@
     "aouad-shop.youcan.store": "hocine4",
     "sisters-shoop.youcan.store": "hocine4",
     "mora-shoop.youcan.store": "hocine3",
+    "benfaresstore.youcan.store": "hocine3",
     "zerodix1.youcan.store": "hocine3",
     
 
