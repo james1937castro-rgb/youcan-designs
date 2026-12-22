@@ -58,6 +58,7 @@
     "mora-shoop.youcan.store": "hocine3",
     "benfaresstore.youcan.store": "hocine4",
     "malbis-shop.youcan.store": "hocine1",
+    "walimora-shop.youcan.store": "hocine4",
     "zerodix1.youcan.store": "hocine3",
     
 
