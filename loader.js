@@ -60,6 +60,7 @@
     "malbis-shop.youcan.store": "hocine1",
     "walimora-shop.youcan.store": "hocine4",
     "core-glow.youcan.store": "hocine4",
+    "damishoes-shop.youcan.store": "hocine4",
     "zerodix1.youcan.store": "hocine3",
     
 
