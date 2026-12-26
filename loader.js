@@ -62,6 +62,7 @@
     "core-glow.youcan.store": "hocine4",
     "damishoes-shop.youcan.store": "hocine4",
     "casa-home.youcan.store": "hocine4",
+    "bella-shoop.youcan.store": "hocine4",
     "zerodix1.youcan.store": "hocine3",
     
 
