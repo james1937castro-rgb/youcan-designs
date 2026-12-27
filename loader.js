@@ -65,7 +65,7 @@
     "bella-shoop.youcan.store": "hocine4",
     "lbahja-shop.youcan.store": "hocine4",
     "oildor-mtou.youcan.store": "hocine4",
-    "noor-shoop.youcan.store": "hocine3",
+    "noor-shoop.youcan.store": "hocine1",
     "zerodix1.youcan.store": "hocine3",
     
 
