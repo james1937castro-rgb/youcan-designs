@@ -66,6 +66,7 @@
     "lbahja-shop.youcan.store": "hocine4",
     "oildor-mtou.youcan.store": "hocine4",
     "noor-shoop.youcan.store": "hocine3",
+    "vitaglow-maroc.youcan.store": "hocine4",
     "zerodix1.youcan.store": "hocine3",
     
 
